@@ -1,0 +1,5 @@
+﻿delivery,review_timing,reviews,share_within_group,avg_review,bad_review_share,avg_days_vs_promised_date,avg_days_vs_delivery
+Geç teslimat,Teslimattan ÖNCE yazıldı,4746,0.7447,1.84,0.752,2.28,-11.21
+Geç teslimat,Teslimattan sonra yazıldı,1627,0.2553,3.525,0.2514,2.54,0.66
+Zamanında teslimat,Teslimattan ÖNCE yazıldı,220,0.0025,3.932,0.1773,-17.99,-5.9
+Zamanında teslimat,Teslimattan sonra yazıldı,88296,0.9975,4.292,0.0922,-12.38,1.09

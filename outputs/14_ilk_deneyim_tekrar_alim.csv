@@ -1,0 +1,8 @@
+﻿dimension,first_experience,customers,repeaters,repeat_rate_90d
+Teslimat,İlk sipariş zamanında geldi,68497,912,0.01331
+Teslimat,İlk sipariş geç geldi,5680,58,0.01021
+Yorum puanı,1-2 yıldız,10003,102,0.0102
+Yorum puanı,3 yıldız,6349,72,0.01134
+Yorum puanı,4-5 yıldız,57298,792,0.01382
+Yorum puanı,Yorum yok,527,4,0.00759
+Toplam,Tüm müşteriler,74177,970,0.01308

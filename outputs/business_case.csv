@@ -1,0 +1,16 @@
+﻿lever,scenario,evidence,late_orders_avoided,bad_reviews_avoided
+L1 Satıcı kargoya teslim SLA programı (işaretli satıcılar),Temkinli,Ölçüldü (satıcı fazlası) + varsayım (kapatılan pay),138.0,24.0
+"L2 Risk bazlı teslim tarihi (Hibrit: max(mevcut, model P85))",Temkinli,Simülasyon,434.0,77.0
+"L3 Zirve dönemi kargo kapasite planı (Black Friday, kriz ayları)",Temkinli,Ölçüldü (kriz fazlası) + varsayım (kapatılan pay),446.0,79.0
+L4 Parçalı gönderim bilgilendirmesi ve paket bazlı takip,Temkinli,Varsayım: A/B testi E2 ile doğrulanacak,0.0,198.0
+L5 Proaktif gecikme bildirimi,Temkinli,Varsayım: A/B testi E1 ile doğrulanacak,0.0,170.0
+L1 Satıcı kargoya teslim SLA programı (işaretli satıcılar),Baz,Ölçüldü (satıcı fazlası) + varsayım (kapatılan pay),230.0,67.0
+"L2 Risk bazlı teslim tarihi (Hibrit: max(mevcut, model P85))",Baz,Simülasyon,620.0,181.0
+"L3 Zirve dönemi kargo kapasite planı (Black Friday, kriz ayları)",Baz,Ölçüldü (kriz fazlası) + varsayım (kapatılan pay),781.0,228.0
+L4 Parçalı gönderim bilgilendirmesi ve paket bazlı takip,Baz,Varsayım: A/B testi E2 ile doğrulanacak,0.0,404.0
+L5 Proaktif gecikme bildirimi,Baz,Varsayım: A/B testi E1 ile doğrulanacak,0.0,340.0
+L1 Satıcı kargoya teslim SLA programı (işaretli satıcılar),İyimser,Ölçüldü (satıcı fazlası) + varsayım (kapatılan pay),345.0,140.0
+"L2 Risk bazlı teslim tarihi (Hibrit: max(mevcut, model P85))",İyimser,Simülasyon,620.0,252.0
+"L3 Zirve dönemi kargo kapasite planı (Black Friday, kriz ayları)",İyimser,Ölçüldü (kriz fazlası) + varsayım (kapatılan pay),1116.0,454.0
+L4 Parçalı gönderim bilgilendirmesi ve paket bazlı takip,İyimser,Varsayım: A/B testi E2 ile doğrulanacak,0.0,620.0
+L5 Proaktif gecikme bildirimi,İyimser,Varsayım: A/B testi E1 ile doğrulanacak,0.0,567.0

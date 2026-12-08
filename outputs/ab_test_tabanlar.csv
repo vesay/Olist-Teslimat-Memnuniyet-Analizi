@@ -1,0 +1,4 @@
+﻿experiment,population,metric,baseline,baseline_low,baseline_high,baseline_current_survey,weekly_eligible_avg,weekly_eligible_last12m
+E1 Proaktif gecikme bildirimi,Geç kalan siparişler (yorumlu),"Kötü yorum oranı (1-2 yıldız), anket düzeltmesi sonrası",0.3808,0.2682,0.4935,0.6242,75.1,111.4
+E2 Parçalı gönderim bilgilendirmesi,Çok kalemli siparişler (yorumlu),"Kötü yorum oranı (1-2 yıldız), anket düzeltmesi sonrası",0.2544,,,0.2669,111.0,143.9
+E3 Tekrar alım (birincil metrik adayı),İlk kez alışveriş yapan müşteriler,90 günde tekrar alım oranı,0.01308,,,,874.1,

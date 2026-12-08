@@ -1,0 +1,4 @@
+﻿scenario,late_orders_avoided,bad_reviews_avoided,late_rate_before,late_rate_after,bad_review_rate_before,bad_review_rate_measurement_fixed,bad_review_rate_after,deliveries_per_year,reviews_per_year,measurement_fix_reviews_affected,avg_review_measured_now,avg_review_after_survey_fix,repeat_gap_pp,revenue_upper_bound_brl,aov_brl
+Temkinli,865,466,0.0776,0.066,0.1342,0.1068,0.1005,74708,74218,4215,4.134,4.228,0.31,369.0,137.63
+Baz,1386,1037,0.0776,0.059,0.1342,0.1156,0.1016,74708,74218,4215,4.134,4.198,0.31,592.0,137.63
+İyimser,1769,1728,0.0776,0.0539,0.1342,0.1243,0.1011,74708,74218,4215,4.134,4.168,0.31,755.0,137.63

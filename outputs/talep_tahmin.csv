@@ -1,0 +1,21 @@
+﻿week,orders_mid,orders_low,orders_high,is_black_friday_week,factor,model,bf_2017_uplift
+2018-08-20,1892,1659,2124,False,1.0,4 haftalık ortalama,2.788
+2018-08-27,1892,1563,2221,False,1.0,4 haftalık ortalama,2.788
+2018-09-03,1892,1489,2295,False,1.0,4 haftalık ortalama,2.788
+2018-09-10,1892,1427,2357,False,1.0,4 haftalık ortalama,2.788
+2018-09-17,1892,1372,2412,False,1.0,4 haftalık ortalama,2.788
+2018-09-24,1892,1322,2461,False,1.0,4 haftalık ortalama,2.788
+2018-10-01,1892,1276,2507,False,1.0,4 haftalık ortalama,2.788
+2018-10-08,1892,1234,2550,False,1.0,4 haftalık ortalama,2.788
+2018-10-15,1892,1194,2590,False,1.0,4 haftalık ortalama,2.788
+2018-10-22,1892,1156,2627,False,1.0,4 haftalık ortalama,2.788
+2018-10-29,1892,1120,2663,False,1.0,4 haftalık ortalama,2.788
+2018-11-05,1892,1086,2697,False,1.0,4 haftalık ortalama,2.788
+2018-11-12,1892,1053,2730,False,1.0,4 haftalık ortalama,2.788
+2018-11-19,5275,1530,9020,True,2.788,4 haftalık ortalama,2.788
+2018-11-26,3679,1007,6351,False,1.945,4 haftalık ortalama,2.788
+2018-12-03,1892,961,2822,False,1.0,4 haftalık ortalama,2.788
+2018-12-10,1892,933,2851,False,1.0,4 haftalık ortalama,2.788
+2018-12-17,1892,905,2879,False,1.0,4 haftalık ortalama,2.788
+2018-12-24,1892,878,2906,False,1.0,4 haftalık ortalama,2.788
+2018-12-31,1892,852,2932,False,1.0,4 haftalık ortalama,2.788

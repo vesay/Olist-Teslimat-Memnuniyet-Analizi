@@ -1,0 +1,17 @@
+﻿model,horizon_weeks,mape,n
+Naif (geçen hafta),1,0.1719,16
+Naif (geçen hafta),2,0.2808,16
+Naif (geçen hafta),3,0.3088,16
+Naif (geçen hafta),4,0.3115,16
+4 haftalık ortalama,1,0.2246,16
+4 haftalık ortalama,2,0.257,16
+4 haftalık ortalama,3,0.2445,16
+4 haftalık ortalama,4,0.2459,16
+Doğrusal trend (son 26 hafta),1,0.239,16
+Doğrusal trend (son 26 hafta),2,0.2583,16
+Doğrusal trend (son 26 hafta),3,0.2669,16
+Doğrusal trend (son 26 hafta),4,0.2691,16
+Holt (üstel düzleştirme),1,0.1981,16
+Holt (üstel düzleştirme),2,0.2633,16
+Holt (üstel düzleştirme),3,0.2968,16
+Holt (üstel düzleştirme),4,0.2917,16

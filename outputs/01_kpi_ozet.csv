@@ -1,0 +1,2 @@
+﻿orders,customers,sellers,gmv_brl,freight_brl,aov_brl,delivered_share,canceled_share,valid_deliveries,late_rate,late_orders,avg_delivery_days,avg_promised_days,avg_review,bad_review_share
+98577,95290,3048,13485812.32,2241160.75,137.81,0.971,0.0118,95530,0.0683,6526,12.59,24.35,4.087,0.1465

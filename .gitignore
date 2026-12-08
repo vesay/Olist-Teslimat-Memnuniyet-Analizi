@@ -1,0 +1,9 @@
+# Üretilen veritabanı (run_all.py ile yeniden oluşur)
+data/olist.db
+
+# Ham veri (~64 MB): scripts/00_download_data.py indirir ve SHA-1 ile doğrular.
+# Kaynak ve güvenlik kaydı (KAYNAK_VE_GUVENLIK.md) repoda kalır.
+indirdiklerim/olist/
+
+__pycache__/
+.pytest_cache/

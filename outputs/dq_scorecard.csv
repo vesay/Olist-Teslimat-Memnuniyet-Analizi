@@ -1,0 +1,14 @@
+﻿dq_rule_id,table,rule,check_type,records_checked,issues,issue_rate,action
+DQ-01,orders,order_id tekil olmalı,Tekillik,99441,0,0.0,Kontrol: sorun yok
+DQ-02,orders→customers,Her siparişin müşterisi customers tablosunda olmalı,İlişki (FK),99441,0,0.0,Kontrol: sorun yok
+DQ-03,order_items,"Kalemin siparişi, ürünü ve satıcısı mevcut olmalı",İlişki (FK),112650,0,0.0,Kontrol: sorun yok
+DQ-04,orders,'delivered' durumundaki siparişin teslim tarihi dolu olmalı,Tamlık,96478,8,8e-05,Teslimat metriklerinden hariç (is_late = NULL)
+DQ-05,payments,Her siparişin en az bir ödeme kaydı olmalı,Tamlık,99441,1,1e-05,Ödeme tutarı NULL; ciro kalemlerden hesaplanır
+DQ-06,products,Ürünün kategorisi dolu olmalı,Tamlık,32951,610,0.01851,Kategori = 'unknown'
+DQ-07,products,Kategorinin İngilizce karşılığı çeviri tablosunda olmalı,Referans,32341,13,0.0004,Portekizce adı kullanılır
+DQ-08,orders,"Zaman sırası: satın alma ≤ onay, satın alma ≤ kargoya veriliş ≤ teslim",Tutarlılık,99441,189,0.0019,İşaretlenir (seq_issue=1); süre analizlerinde hariç
+DQ-09,orders,İptal/temin edilemedi durumundaki siparişin teslim tarihi olmamalı,Tutarlılık,1234,6,0.00486,Durum esas alınır; teslimat analizine girmez
+DQ-10,payments↔order_items,Ödenen tutar ile kalem+kargo toplamı farkı ≤ 1 BRL olmalı,Tutarlılık,98665,312,0.00316,Fark taksit faizi/kupondan kaynaklanır; ciro olarak kalem tutarı kullanılır
+DQ-11,reviews,Sipariş başına en fazla 1 yorum olmalı,Mükerrerlik,98673,547,0.00554,En son yanıtlanan yorum tutulur
+DQ-12,orders,Ay hacmi medyan ayın %10'u altındaysa ay eksik kabul edilir (aylar: 2017-01–2018-08),Kapsam,99441,349,0.00351,Pencere dışı siparişler in_window=0 ile işaretlenir
+DQ-13,orders,Veri çekim kesintisi: günlük hacim önceki 28 gün medyanının %60'ı altına düşüp toparlanmıyorsa kesik kabul edilir (son tam gün: 2018-08-22),Kapsam,99092,515,0.0052,Kesik günlerdeki siparişler in_window=0 ile işaretlenir

@@ -1,0 +1,4 @@
+﻿flag,sellers,deliveries,late_handoffs,late_orders,gmv_brl,deliveries_share_of_platform,late_handoffs_share_of_platform,late_orders_share_of_platform,gmv_share_of_platform,late_handoff_rate,late_rate,expected_false_flags_if_no_true_difference,sellers_tested
+Kırmızı (platformun 2 katından anlamlı yüksek),54,7060,2375,775,871877.16,0.0739,0.2774,0.1188,0.0665,0.3364,0.1098,15.4,615
+Normal,494,62768,2871,3824,8010606.78,0.6571,0.3353,0.586,0.6114,0.0457,0.0609,15.4,615
+Sarı (platformdan anlamlı yüksek),67,9766,1682,846,1202301.48,0.1022,0.1964,0.1296,0.0918,0.1722,0.0866,15.4,615

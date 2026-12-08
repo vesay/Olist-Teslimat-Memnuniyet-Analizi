@@ -1,0 +1,4 @@
+﻿route_type,deliveries,avg_promised_days,avg_delivery_days,avg_buffer_days,share_7plus_days_early,share_14plus_days_early,late_rate
+Aynı eyalet,34194,18.2,8.0,10.3,0.7639,0.2968,0.0456
+Eyaletler arası,61336,27.8,15.2,12.6,0.8049,0.5129,0.081
+Toplam,95530,24.3,12.6,11.8,0.7902,0.4356,0.0683

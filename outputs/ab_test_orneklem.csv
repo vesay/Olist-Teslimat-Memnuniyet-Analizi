@@ -1,0 +1,14 @@
+﻿experiment,baseline,mde_abs,mde_rel,target,n_per_arm,n_total,weekly_eligible,weeks_needed,n_per_arm_worst_baseline,weeks_needed_worst_baseline
+E1 Proaktif gecikme bildirimi,0.3808,0.03,0.079,0.3508,4046,8092,111.4,72.6,4352.0,78.1
+E1 Proaktif gecikme bildirimi,0.3808,0.05,0.131,0.3308,1439,2878,111.4,25.8,1563.0,28.1
+E1 Proaktif gecikme bildirimi,0.3808,0.06,0.158,0.3208,992,1984,111.4,17.8,1084.0,19.5
+E1 Proaktif gecikme bildirimi,0.3808,0.08,0.21,0.3008,550,1100,111.4,9.9,607.0,10.9
+E1 Proaktif gecikme bildirimi,0.3808,0.1,0.263,0.2808,347,694,111.4,6.2,387.0,6.9
+E2 Parçalı gönderim bilgilendirmesi,0.2544,0.02,0.079,0.2344,7247,14494,143.9,100.7,,
+E2 Parçalı gönderim bilgilendirmesi,0.2544,0.03,0.118,0.2244,3175,6350,143.9,44.1,,
+E2 Parçalı gönderim bilgilendirmesi,0.2544,0.05,0.197,0.2044,1109,2218,143.9,15.4,,
+E2 Parçalı gönderim bilgilendirmesi,0.2544,0.08,0.314,0.1744,412,824,143.9,5.7,,
+E3 Tekrar alım (birincil metrik adayı),0.01308,0.001,0.076,0.01408,210280,420560,874.1,481.1,,
+E3 Tekrar alım (birincil metrik adayı),0.01308,0.002,0.153,0.01508,54477,108954,874.1,124.6,,
+E3 Tekrar alım (birincil metrik adayı),0.01308,0.003,0.229,0.01608,25059,50118,874.1,57.3,,
+E3 Tekrar alım (birincil metrik adayı),0.01308,0.005,0.382,0.01808,9630,19260,874.1,22.0,,
